@@ -55,13 +55,6 @@ observability-in-a-box/
    └─ otel.js
 ```
 
-## What to say in interviews
-
-- **Metrics**: Prometheus scrapes the OTEL collector’s `/metrics`, which aggregates app metrics sent via OTLP. You can see RPS, error rate, latency.
-- **Logs**: App → OTEL collector → Loki. Query logs in Grafana Explore with `{service_name="o11y-demo"}` and correlate with traces.
-- **Traces**: App → OTEL collector → Tempo. View spans in Grafana Explore/Tempo.
-- **Synthetic checks**: Blackbox exporter probes `/health` and exposes probe results as metrics to Prometheus.
-
 ## Next steps (stretch goals)
 
 - Convert this to Kubernetes using Kind + Helm (production-like).
